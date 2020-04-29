@@ -45,7 +45,7 @@ all child classes should be substitutable for their parent's classes.
 * if you're not consistent with the way you're using a function you're breaking Liskov's Substitution i.e: changing the expected input to int from a string on the child
 
 
-`
+```
 class Cow {
 	public function eat(string $food)
 	{
@@ -62,7 +62,7 @@ $fluffycow = new FluffyCow();
 echo $fluffycow->eat('grass', 'water');
 $cow = new Cow();
 $cow->eat('grass');
-` 
+``` 
 
 ***
 
@@ -81,7 +81,7 @@ $cow->eat('grass');
 >Don't implement things you don't need!
 
 
-`
+```
 interface beACow {
 	public function eat($food);
 	public function sleep();
@@ -102,7 +102,7 @@ class FluffyCow extends Cow implements beACow {
 		// code in here
 	}
 }
-`
+```
 
 ***
 
@@ -116,7 +116,7 @@ class FluffyCow extends Cow implements beACow {
 
 > in your parameters uses an abstract or an interface don't use a class name.
 
-`
+```
 interface CanFlyInDark {}
 class Bat extends Animal extends CanFlyInDark {
      public function flyInDark() {}
@@ -129,7 +129,7 @@ function MakeAnimalsFlyInDark(CanFlyInDark $animals) {
 class Midge extends Animal implements CanFlyInDark {
    public Function flyInDark() {}
 }
-`
+```
 ***
 
 

@@ -17,6 +17,7 @@
 > Everything must have one root(top)-level namespace but you're allowed as many sub-namespaces as you need.
 > So that its configured to know that it starts looking at the root-level of the class files.
 > Once we've configured autoloader run `$ composer dumpautoload`
+> last thing we need to do, when we run the composer: use `require "vendor/autoload.php";` on every page you make. 
 
 ```
 {

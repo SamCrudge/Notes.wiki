@@ -9,6 +9,9 @@
 > Current way of autoloading is in the PSR.
 
 ## Composer
+
+[Installing Composer](https://duvien.com/blog/installing-composer-mac-osx)
+
 > Package manager allows us to download other peoples code (Dependencies).
 > Composer is PHP's package manager.
 > You must match your namespace structure to our file structure and vice-versa.

@@ -78,8 +78,7 @@ sendEmail($email);
 
 # Adaptor pattern
 
-> trying to use a library but it's not polymorphic with our code (compatible).
-> 
+> Trying to use a library but it's not polymorphic with our code (compatible). 
 
 ### Problem
 
@@ -141,10 +140,36 @@ signIn($adminUser);
 
 > The singleton pattern is either a Design pattern or an Anti-pattern, situation dependant & opinion.
 > Can only be instantiated once. only one instance of the class is a Singleton.
-> not easy to achieve in some languages.
-> they solve if you want an object you only want one version of.
-E.G:
+> Not easy to achieve in some languages.
+> They solve if you want an object you only want one version of.
+<u>E.G:</u>
 * Application settings where one use of that data is required. 
 * Its the only version of that data - Environment variables. One source of truth. 
-* 
+
 [Code reference ](https://sourcemaking.com/design_patterns/singleton)
+
+***
+
+# God Class
+
+> Anti-pattern
+> Opposite of Singleton, everything goes in one class.
+> A Single class with everything in it.
+
+* Ridiculously common.
+* Happens when unknowing dev's need to add class's without realising the issue.
+* Due to the sheer amount of code you can get "Code blindness" where there's too much code to try to understand it.
+
+***
+
+# Golden Hammer
+
+> Anti-pattern 
+> Using an X for what it wasn't designed for.
+* Common with Ignorance, Pride, Narrow-Mindedness.
+> Common with a lot of success with a tool/framework/solution so it's implemented to any task without looking for the best-suited tool/framework.
+* Common with tech-stacks.
+
+***
+
+Research your problems! don't settle for a hack!

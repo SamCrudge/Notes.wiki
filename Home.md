@@ -1,4 +1,5 @@
 <u>PHP OOP</u>
 
-* [Solid Principles](https://github.com/Samuelcrudge/notes/wiki/OO-PHP---SOLID)
-* [Namespacing](https://github.com/Samuelcrudge/notes/wiki/Namespaces)
+* [Solid Principles.](https://github.com/Samuelcrudge/notes/wiki/OO-PHP---SOLID)
+* [Namespacing.](https://github.com/Samuelcrudge/notes/wiki/Namespaces)
+* [Exceptions & Handling them.](https://github.com/Samuelcrudge/notes/wiki/Exceptions---Error-handling)

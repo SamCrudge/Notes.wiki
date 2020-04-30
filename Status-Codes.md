@@ -1,9 +1,3 @@
-#HTTP Headers
->HTTP is an object that's being sent as an object.
-> They come as Key-value pairs and a body with the main content.
-
-## Status Codes
-
 **100 Group - Informational Group**
 > HTTP Request has not finished sending, Informational Response.
 

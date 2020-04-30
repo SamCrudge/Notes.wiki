@@ -1,3 +1,7 @@
+### Easier to Maintain Code, Easier to understand & Clean Code!
+ 
+***
+
 ### S - <u>Single Responsibility </u>
 
 
@@ -130,7 +134,3 @@ class Midge extends Animal implements CanFlyInDark {
    public Function flyInDark() {}
 }
 ```
-***
-
-
-

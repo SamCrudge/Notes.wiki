@@ -3,3 +3,4 @@
 * [Solid Principles.](https://github.com/Samuelcrudge/notes/wiki/OO-PHP---SOLID)
 * [Namespacing.](https://github.com/Samuelcrudge/notes/wiki/Namespaces)
 * [Exceptions & Handling them.](https://github.com/Samuelcrudge/notes/wiki/Exceptions---Error-handling)
+* [Design-Patterns.](https://github.com/Samuelcrudge/notes/wiki/Design-Patterns-&-Anti-patterns)

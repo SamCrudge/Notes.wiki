@@ -5,3 +5,4 @@
 * [Exceptions & Handling them.](https://github.com/Samuelcrudge/notes/wiki/Exceptions---Error-handling)
 * [Design-Patterns.](https://github.com/Samuelcrudge/notes/wiki/Design-Patterns-&-Anti-patterns)
 * [HTTP Requests.](https://github.com/Samuelcrudge/notes/wiki/HTTP-Requests)
+* [Status Codes.](https://github.com/Samuelcrudge/notes/wiki/Status-Codes)

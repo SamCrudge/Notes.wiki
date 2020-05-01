@@ -6,4 +6,4 @@
 * [Design-Patterns.](https://github.com/Samuelcrudge/notes/wiki/Design-Patterns-&-Anti-patterns)
 * [HTTP Requests.](https://github.com/Samuelcrudge/notes/wiki/HTTP-Requests)
 * [Status Codes.](https://github.com/Samuelcrudge/notes/wiki/Status-Codes)
-* [Unit Testing.](https://github.com/Samuelcrudge/notes/wiki/Unit-Testing.)
+* [Unit Testing.](https://github.com/Samuelcrudge/notes/wiki/Unit-Testing)

@@ -8,3 +8,4 @@
 * [HTTP Requests.](https://github.com/Samuelcrudge/notes/wiki/HTTP-Requests)
 * [Status Codes.](https://github.com/Samuelcrudge/notes/wiki/Status-Codes)
 * [Unit Testing.](https://github.com/Samuelcrudge/notes/wiki/Unit-Testing)
+* [Cookies & Sessions](https://github.com/Samuelcrudge/notes/wiki/Cookies-&-sessions)

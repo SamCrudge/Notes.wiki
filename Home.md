@@ -1,6 +1,6 @@
 <u>PHP OOP</u>
 
-* [Solid Principles.](https://github.com/Samuelcrudge/notes/wiki/OO-PHP---SOLID)
+* [Solid Principles.](https://github.com/Samuelcrudge/notes/wiki/SOLID-Principles)
 * [Auto-loading.](https://github.com/Samuelcrudge/notes/wiki/Autoloading)
 * [Namespacing.](https://github.com/Samuelcrudge/notes/wiki/Namespaces)
 * [Exceptions & Handling them.](https://github.com/Samuelcrudge/notes/wiki/Exceptions---Error-handling)

@@ -9,3 +9,5 @@
 * [Status Codes.](https://github.com/Samuelcrudge/notes/wiki/Status-Codes)
 * [Unit Testing.](https://github.com/Samuelcrudge/notes/wiki/Unit-Testing)
 * [Cookies & Sessions](https://github.com/Samuelcrudge/notes/wiki/Cookies-&-sessions)
+
+* [Folder Structure](https://github.com/Samuelcrudge/notes/wiki/Project-Folder-Setup)

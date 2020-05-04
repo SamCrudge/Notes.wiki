@@ -1,5 +1,6 @@
 <u>PHP OOP</u>
-
+* [Folder Structure](https://github.com/Samuelcrudge/notes/wiki/Project-Folder-Setup)
+***
 * [Solid Principles.](https://github.com/Samuelcrudge/notes/wiki/SOLID-Principles)
 * [Auto-loading.](https://github.com/Samuelcrudge/notes/wiki/Autoloading)
 * [Namespacing.](https://github.com/Samuelcrudge/notes/wiki/Namespaces)
@@ -10,4 +11,3 @@
 * [Unit Testing.](https://github.com/Samuelcrudge/notes/wiki/Unit-Testing)
 * [Cookies & Sessions](https://github.com/Samuelcrudge/notes/wiki/Cookies-&-sessions)
 
-* [Folder Structure](https://github.com/Samuelcrudge/notes/wiki/Project-Folder-Setup)

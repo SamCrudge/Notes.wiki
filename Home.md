@@ -10,4 +10,4 @@
 * [Status Codes.](https://github.com/Samuelcrudge/notes/wiki/Status-Codes)
 * [Unit Testing.](https://github.com/Samuelcrudge/notes/wiki/Unit-Testing)
 * [Cookies & Sessions](https://github.com/Samuelcrudge/notes/wiki/Cookies-&-sessions)
-* [MVC & ADR] (https://github.com/SamCrudge/notes/wiki/MVC---Design-pattern-structure)
+* [MVC & ADR](https://github.com/SamCrudge/notes/wiki/MVC---Design-pattern-structure)

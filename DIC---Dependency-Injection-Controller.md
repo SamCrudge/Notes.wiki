@@ -43,5 +43,5 @@ $dic['PostcodeController'] = new PostcodeControllerFactory();
 $controller = $dic['EmailController'];
 ```
 
-![Picture of DIC](https://ibb.co/L6nSDDS)
+![Picture of DIC](https://i.ibb.co/d6GBssB/Screenshot-2020-05-13-at-14-27-12.png)
 

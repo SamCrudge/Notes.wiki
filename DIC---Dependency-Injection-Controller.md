@@ -42,3 +42,6 @@ $dic['PostcodeController'] = new PostcodeControllerFactory();
 // to instantiate the controller we get it from the DIC
 $controller = $dic['EmailController'];
 ```
+
+![Picture of DIC](https://ibb.co/L6nSDDS)
+

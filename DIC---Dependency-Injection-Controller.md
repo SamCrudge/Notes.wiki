@@ -129,3 +129,5 @@ class ExampleController extends Controller
 ```
 
 Putting factories in the DIC by putting it in the Dependencies
+
+Controller becomes procedural 

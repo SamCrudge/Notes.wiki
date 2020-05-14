@@ -13,3 +13,6 @@ Go to controllers.
 *go to controller and add the data and the renderer to the return using the same paths the templating engine on the dependencies.
 
 
+# View
+
+In the View Echo $Key of the Associated array to get value.

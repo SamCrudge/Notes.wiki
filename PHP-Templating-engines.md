@@ -1,5 +1,5 @@
 # PHPRenderer
-
+> The View is where you output X onto Destination.
 Go to controllers.
 
 *Add renderer to the constructor and type-hint it to phprenderer.

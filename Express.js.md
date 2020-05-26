@@ -40,3 +40,13 @@ we need a package called body-parser, use it as middleware, you can then access 
 1. npm install body-parser --save
 2. require and set up in the JS file where it is needed.
 
+# Response Types
+
+* res.send()
+- Sends simple text back to the browser
+- great for development and testing but not really for live API or site.
+* res.json()
+- Works in the same way as res.send(), but it is specifically for sending JSON data.
+- Really easy to use, you just need to put a JSON object into the response.
+- What gets used in real life APIs.
+

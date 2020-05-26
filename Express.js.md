@@ -50,3 +50,44 @@ we need a package called body-parser, use it as middleware, you can then access 
 - Really easy to use, you just need to put a JSON object into the response.
 - What gets used in real life APIs.
 
+
+# Templating engines in express
+
+> Fortunately there is already an express handlebars package
+
+
+to install
+
+1. npm install express-handlebars
+2. require handlebars where needed.
+```
+const express = require('express');
+const bodyP = require('body-parser');
+
+var exphbs = require('express-handlebars');
+
+var jsonParser = bodyP.json();
+
+const app = express();
+const port = 3002;
+
+app.engine('handlebars', exphbs());
+app.set('View engine', 'handlebars');
+```
+
+# Serving static content
+
+1. create public dir where we can store any static content
+ - stylesheets, images, fonts. ect
+2. we then need to tell express about the public directory
+
+app.use(express.static('public'));
+
+makes all files in the public directory available.
+
+> Things that will never change e.g
+> displaying data in a templates using express-handlebars
+ - u need to have a views/layouts folder that contains main.handlebars which wraps around the other templates using {{{body}}}
+- then your other templates should just sit inside the views, not the layouts folder
+ use res.render('templatename', data) to actually render one of your handlebars templates
+- using handlebars placeholders is exactly the same as last time.

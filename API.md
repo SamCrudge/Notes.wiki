@@ -110,8 +110,18 @@
 
  - Technically, when you create/update a user, you should only get back whether it worked or not. Not the data that you send originally.
   - Might mean you need to create multiple API calls/
-  1* Create the data.
-  2* Retrieve the newly created DATA.
+    1. Create the data.
+    1. Retrieve the newly created DATA.
  - This is because API's should follow the single responsibility principle, separation of concerns.
  - A compromise might be to return IDs of newly created or modified entries.
- - 
+ 
+> the positives outweigh the negatives of REST.
+
+## Documenting RESTful API's
+ 
+> Documenting is crucial, API's are built to be used, usability must be key.
+> The link in the Curriculum shows how to document an API 
+[API documentation](https://gist.github.com/iros/3426278)
+
+> Try to write the Doc's before you actually code if possible.
+> Swagger and Open API are tools that can document this for you.

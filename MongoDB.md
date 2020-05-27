@@ -108,4 +108,16 @@ Deleting a single document in a collection
 ```
 deletes the first record with the name of `Bob`
 
+
+# Accessing data via ID 
+
+You cant manually stick the _id into a query, you need to pass it through a Mongo function to format it correctly
+
+We require the objected function from mongo
+```
+var ObjectId = require('mongodb').Object.id
+```
+We can then use the ObjectId() function to format _ids correctly.
+
+
 https://docs.mongodb.com/manual/reference/operator/query/

@@ -13,4 +13,4 @@ you can allow public access to certain endpoints, for example, public for Get re
 
 - Oauth2
 standardisation of how to perform authentication
-![diagram](https://ibb.co/4sFbCBm)
+![diagram](https://i.ibb.co/TKwQJzv/image.png)

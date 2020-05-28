@@ -33,14 +33,14 @@ test('add's 1 +2 to equal 3', () => {
 });
 ```
 Assertions
-toBe() - is the equivalent to a ===
-toEqual() - ==
-toBeNull() - checks to see if its null
-toThrow() - checks for an error
-toBeGreaterThan() - checking to make sure number is greater
-toContain() - checks to see if a given item is inside an array
-toContainEqual() - to check to see if multiple items are in an array
-Can also do negative assertions
+* toBe() - is the equivalent to a ===
+* toEqual() - ==
+* toBeNull() - checks to see if its null
+* toThrow() - checks for an error
+* toBeGreaterThan() - checking to make sure number is greater
+* toContain() - checks to see if a given item is inside an array
+* toContainEqual() - to check to see if multiple items are in an array
+* Can also do negative assertions
 not.toBe() = != 
 so on.
 

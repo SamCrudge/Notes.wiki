@@ -12,7 +12,7 @@ Installing JEst
 ```
 npm install jest --save-dev
 - add the following to our package.json
-```
+
 {
  "scripts": {
    "test":"jest"

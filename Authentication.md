@@ -13,4 +13,4 @@ you can allow public access to certain endpoints, for example, public for Get re
 
 - Oauth2
 standardisation of how to perform authentication
-![](https://files.slack.com/files-pri/T3CSKGCFN-F014E1L1AAE/image.png)
+![diagram](https://ibb.co/4sFbCBm)

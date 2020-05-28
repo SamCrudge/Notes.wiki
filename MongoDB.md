@@ -1,5 +1,7 @@
 # MongoDB
 
+mongodb://localhost:27017
+
 Not a relational DB
  - MySQL has relationships between different pieces of data
 It's a different way of thinking of DB document storage.

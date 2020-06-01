@@ -107,3 +107,5 @@ import Nyn from 'react-nyan'
 4. Use it.
 
 <Nyan />
+
+- There are external libraries for loads of things.

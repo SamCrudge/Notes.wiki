@@ -19,4 +19,3 @@ foo('cheese'); // returns cheese
 ```
 
 We can also use exports.functionName = functionName if you need to make a module export multiple functions.
-

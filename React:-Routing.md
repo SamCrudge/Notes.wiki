@@ -56,11 +56,11 @@ import {Route, Link, BrowserRouter as Router, Switch} from 'react-router-dom'
 
 Adding Exact with a switch statement for directing to a 404.
 ```
-                   <Switch> // standard switch statement that goes through each URL to check
-                      <Route exact path="/" component={App}/>
-                      <Route exact path="/users" component={Users}/> //using exact stops /user/dsf
-                      <Route exact path="/contact" component={Contact}/>// from working.
-                      <Route component={ NotFound }/>//will load this when none of the above match
-                   </Switch>
+<Switch> // standard switch statement that goes through each URL to check
+    <Route exact path="/" component={App}/>
+    <Route exact path="/users" component={Users}/> //using exact stops /user/dsf
+    <Route exact path="/contact" component={Contact}/>// from working.
+    <Route component={ NotFound }/>//will load this when none of the above match
+</Switch>
 ```
 

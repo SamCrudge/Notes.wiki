@@ -1,6 +1,6 @@
 # Node
 
-- Node.ks is a Javascript runtime, created in 2009.
+- Node.js is a Javascript runtime, created in 2009.
 > an event-driven non-blocking I/O model that makes it lightweight and efficient.
 > Powered with V9, Chromes JS runtime. - Super Quick. They took V8 out of chrome, wrapped it in an HTTP request/response handler and they made it run on Linux. Node.js is the equivalent to Apache and PHP in LAMP.
 > Node is very fast due to being able to do lots of things concurrently.

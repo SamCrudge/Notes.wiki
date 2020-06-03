@@ -48,3 +48,70 @@ ReactDOM.render(
 );
 ```
 Good for Small changes using stateful components.
+
+```
+function App(props) {
+    const [count, setCount] = useState(0)
+    const [name, setName] = useState(props.name)
+    return (
+        <div>
+            <h1>Hello {name}</h1>
+            <p>You clicked {count} times</p>
+            <button onClick={() => setCount(count + 1)}>
+                Click me
+            </button>
+        </div>
+    )
+}
+ReactDOM.render(
+    <App name="Sarah" />,
+    document.getElementById('root')
+);
+```
+
+You could use setName on a onChange event that would set the name of the input.
+
+
+# Effect Hook
+-Iclude it in our import
+```
+import React, {useState, useEffect} from 'react'
+```
+> Anything that would usually be inside a lifecycle method is treated as a side effect
+> Replaces the 3 functions componentDidMount/componentDidUpate/componentWillUnmount into a single functions
+ - stopping duplicate code
+
+> React runs useEffec() after every render (including the first)
+```
+  useEffect(() => {
+        document.title = `You Clicked ${count} times`
+    })
+```
+changes the title on click to the amount of clicked times.
+
+# Custom hooks
+> Basically just normal JS functions with normal JS returns rather than JSX
+ - eg: you might need bitcoin prices in lots of places in your application, so make a function to call wherever you need it.
+- Custom hook should all start with the word **use** to identify them as a custom hook.
+### Custom Hook Component
+```
+import React, {useState, useEffect} from 'react';
+function useBitcoinPrice() {
+    const [bitcoinPrice, setBitcoinPrice] = useState(0)
+    useEffect(() => {
+        fetch('https://api.coindesk.com/v1/bpi/currentprice/gbp.json')
+            .then((data)=>{return data.json()})
+            .then((data)=> {
+                let rate_float = parseFloat(data.bpi.GBP.rate_float).toFixed(2)
+                setBitcoinPrice(rate_float)
+            })
+    })
+    return bitcoinPrice
+}
+export default useBitcoinPrice;
+```
+> two components calling the same custom hook each have their own state
+ - eg: a custom hook to randomly generate a number twice in a component would give you 2 different numbers.
+
+- Only call hooks at the top level of your component (first item of the component)
+- not inside loops, conditions or nested functions

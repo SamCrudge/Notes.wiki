@@ -2,6 +2,7 @@
 
 > Data flows down in React, it does not flow up.
 - Think of a champagne flute pyramid
+[Medium link on Data-flow](https://medium.embengineering.com/in-react-js-data-flows-in-one-direction-from-parent-to-child-841103ed3aed)
 ![Diagram](https://miro.medium.com/max/1182/0*35JeHn5u_Kldva32.png)
 - Props are passed from parent to child, they can also be combined with state.
 > Passomg state into props

@@ -46,5 +46,5 @@ ReactDOM.render(
     <App />,
     document.getElementById('root')
 );
-
 ```
+Good for Small changes using stateful components.

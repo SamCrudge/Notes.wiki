@@ -3,7 +3,7 @@
 > Allows us to load different components based on URL.
 - to do this, we use react-router-dom package
 ```
-npm install react-router-dom
+npm install react-router-dom --save
 // cancel npm start before you do.
 
 // Index.js
